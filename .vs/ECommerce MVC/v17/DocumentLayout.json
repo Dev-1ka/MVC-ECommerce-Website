@@ -1,0 +1,526 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515115555_SoftDelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ECommerce MVC\\Migrations\\20260515115555_SoftDelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\migrations\\20260515115206_updates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\migrations\\20260515115206_updates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\models\\viewmodels\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\models\\viewmodels\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\migrations\\20260515103320_adminseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\migrations\\20260515103320_adminseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\migrations\\20260515092338_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\migrations\\20260515092338_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\migrations\\20260515094831_seed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\migrations\\20260515094831_seed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|c:\\users\\devika.unnikrishnan\\documents\\dot net projects\\ecommerce mvc\\ecommerce mvc\\ecommerce mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D0959CFF-2C4F-4BC7-8463-AA30F4566E8B}|ECommerce MVC\\ECommerce MVC.csproj|solutionrelative:ecommerce mvc\\ecommerce mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260515115555_SoftDelete.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515115555_SoftDelete.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Migrations\\20260515115555_SoftDelete.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515115555_SoftDelete.cs",
+              "RelativeToolTip": "ECommerce MVC\\Migrations\\20260515115555_SoftDelete.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:55:55.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Data\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "ECommerce MVC\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:43:52.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ECommerce MVC\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAwwF0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:38:52.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ECommerce MVC\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:02:51.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Models\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "ECommerce MVC\\Models\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:50:46.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PaginatedList.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\ViewModels\\PaginatedList.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Models\\ViewModels\\PaginatedList.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\ViewModels\\PaginatedList.cs",
+              "RelativeToolTip": "ECommerce MVC\\Models\\ViewModels\\PaginatedList.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T10:57:43.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "ECommerce MVC\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:50:58.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ECommerce MVC\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T09:53:14.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\Product.cs",
+              "RelativeToolTip": "ECommerce MVC\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:50:50.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260515115206_Updates.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515115206_Updates.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Migrations\\20260515115206_Updates.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515115206_Updates.cs",
+              "RelativeToolTip": "ECommerce MVC\\Migrations\\20260515115206_Updates.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:52:06.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "ECommerce MVC\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:04:18.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "ECommerce MVC\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:47:43.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ECommerce MVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:47:53.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "ECommerce MVC\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T09:53:29.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ECommerce MVC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwDsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:52:03.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ECommerce MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:28:13.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "ECommerce MVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\appsettings.json",
+              "RelativeToolTip": "ECommerce MVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-15T09:07:40.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ECommerce MVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T10:13:35.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260515103320_AdminSeed.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515103320_AdminSeed.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Migrations\\20260515103320_AdminSeed.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515103320_AdminSeed.cs",
+              "RelativeToolTip": "ECommerce MVC\\Migrations\\20260515103320_AdminSeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T10:33:20.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Program.cs",
+              "RelativeToolTip": "ECommerce MVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:07:35.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260515092338_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515092338_Initial.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Migrations\\20260515092338_Initial.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515092338_Initial.cs",
+              "RelativeToolTip": "ECommerce MVC\\Migrations\\20260515092338_Initial.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:23:39.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260515094831_Seed.cs",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515094831_Seed.cs",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Migrations\\20260515094831_Seed.cs",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Migrations\\20260515094831_Seed.cs",
+              "RelativeToolTip": "ECommerce MVC\\Migrations\\20260515094831_Seed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:48:31.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ECommerce MVC.csproj",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\ECommerce MVC.csproj",
+              "RelativeDocumentMoniker": "ECommerce MVC\\ECommerce MVC.csproj",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\ECommerce MVC.csproj",
+              "RelativeToolTip": "ECommerce MVC\\ECommerce MVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-15T10:11:35.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ECommerce MVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T10:07:37.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "ECommerce MVC\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T10:12:32.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "ECommerce MVC\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T10:48:45.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "ECommerce MVC\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwCAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T10:49:14.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "ECommerce MVC\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwD4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T10:49:42.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "ECommerce MVC\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T10:47:47.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerce MVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ECommerce MVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAADwvxUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T10:05:24.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ECommerce MVC\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\devika.unnikrishnan\\Documents\\DOT NET PROJECTS\\ECommerce MVC\\ECommerce MVC\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ECommerce MVC\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-15T10:18:11.387Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

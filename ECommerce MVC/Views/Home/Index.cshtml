@@ -1,0 +1,52 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<style>
+    .hero-section {
+        height: 75vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        border-radius: 20px;
+        margin-top: 20px;
+        background-color: white;
+    }
+
+    .hero-btn {
+        transition: 0.3s;
+    }
+
+    .hero-btn:hover {
+        transform: translateY(-3px);
+    }
+</style>
+
+<div class="container">
+    <div class="hero-section shadow-lg">
+
+        <div>
+
+            <h1 class="display-2 fw-bold mb-5">
+                Welcome to ShoeStore
+            </h1>
+
+            <div class="d-flex justify-content-center gap-3">
+
+                <a class="btn btn-primary btn-lg px-5 py-3 hero-btn"
+                   href="/Account/Login">
+                    Login
+                </a>
+
+                <a class="btn btn-success btn-lg px-5 py-3 hero-btn"
+                   href="/Account/Register">
+                    Register
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
